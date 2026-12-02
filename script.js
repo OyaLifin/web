@@ -834,7 +834,7 @@ function renderSelectedWork(rows) {
       const btnLabel = escapeHTML(item.BUTTON_LABEL || "PREVIEW EDIT");
       const creatorName = escapeHTML(item.CREATOR_NAME || "");
       const badge = escapeHTML(item.FEATURED_BADGE || category);
-      const techMeta = escapeHTML(item.TECH_META || "9:16 VERTICAL MASTER");
+      const techMeta = escapeHTML(item.TECH_META || " ");
       const toneClass = `poster-tone-${(idx % 3) + 1}`;
 
       return `
